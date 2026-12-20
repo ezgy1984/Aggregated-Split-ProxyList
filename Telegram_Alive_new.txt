@@ -89,7 +89,6 @@ vless://24491fcb-f180-4e9f-b091-36cfb2d918ce@194.58.68.192:443?flow=xtls-rprx-vi
 vless://24bc6f99-bb3c-405b-9f99-e27c5012cf45@85.189.89.182:20086?flow=xtls-rprx-vision&fp=chrome&pbk=p6xwBXTFkq8nzeO8zjPTSHANvS2DfstuG-Vp134hBGs&security=reality&sni=aws.amazon.com&type=tcp#🛡🇬🇧 85.189.89.182:20086🍤
 vless://2571510c-2f91-49ac-b5f6-8f03893d1c51@185.141.227.228:8443?security=reality&sni=iv.kommersant.ru&fp=firefox&pbk=UsIT-zjeviusx9Av1bItm6yZiZCW56J1P1zvoQAOpU0&sid=0123456789abcdef&type=grpc#🛡🇷🇺 185.141.227.228:8443🎱
 vless://2571510c-2f91-ef08-b5f6-8f03893d1c51@185.141.227.228:443?security=reality&sni=max.ru&fp=firefox&pbk=UsIT-zjeviusx9Av1bItm6yZiZCW56J1P1zvoQAOpU0&sid=0123456789abcdef&type=tcp#🛡🇷🇺 185.141.227.228:443🎭
-vless://26156d2f-6cde-455e-a5ac-372d989161f1@78.24.92.221:443?type=xhttp&security=tls&sni=img-ymk0pz4.cdnphotos.org&path=/api/v1/&mode=auto#🛡🇷🇺 78.24.92.221:443🍗
 vless://26843758-24de-4f76-b5d0-624038e353c4@71b840t.de7.h1clayd.click:443?security=reality&type=tcp&packetEncoding=xudp&sni=71b840t.de7.h1clayd.click&fp=chrome&sid=e572b6579ea525d4&pbk=3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE#🛡🇪🇪 79.182.72.101:443🎈
 vless://28148be2-61a7-4f36-8adb-030cc9f82bd0@62.210.24.143:32202?fp=chrome&host=www.amazon.com&mode=auto&path=%2FG3EEoH63&pbk=bGe_-nAtOq6_w_2mv6pcmD8RzJP65Tti-vyMP2hAwDc&security=reality&sid=f57d8f26&sni=www.amazon.com&type=xhttp#🛡🇫🇷 62.210.24.143:32202🍣
 vless://28491261-b8df-4cb1-91eb-9844a66a9811@201.58.189.223:9443?flow=xtls-rprx-vision&security=reality&sni=po2.hys.braidx.tech&fp=chrome&pbk=V-cWjK_GZ0PTJ3wnUHgwey_dNWI6_QNXsC9CdmA0mVI&sid=408c85938839e89f&type=tcp#🛡🇵🇱 201.58.189.223:9443🎠
@@ -203,8 +202,6 @@ vless://4bec3709-0954-4173-ae59-3dee6cb8b961@147.45.97.130:2066?flow=xtls-rprx-v
 vless://4d8d9640-7cc7-4c55-ba54-6ce0d1709541@141.193.213.20:8443?security=tls&type=ws&sni=matrix.learnpodedu.com&ed=2560#🛡🇺🇸 141.193.213.20:8443🚚
 vless://4d8d9640-7cc7-4c55-ba54-6ce0d1709541@141.193.213.21:8443?security=tls&sni=matrix.learnpodedu.com&type=ws&packetEncoding=xudp#🛡🇺🇸 141.193.213.21:8443🏎️
 vless://4e2534df-7edd-40a7-9da9-9e8eb80cd4e9@46.149.68.20:2101?flow=xtls-rprx-vision&fp=firefox&pbk=4JIaQ77h0-DJ-EmVJe_9bIxPBsxp7Drr4cJPC5ICN1U&security=reality&sid=af6bd9c40ec3b19b&sni=ads.x5.ru&type=tcp#🛡🇷🇺 46.149.68.20:2101🎱
-vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.21.34.106:443?fp=safari&path=%2Ftyxyws&security=tls&sni=jp3.yohototo.top&type=ws#🛡🌐 104.21.34.106:443🎤
-vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.21.34.106:443?security=tls&sni=jp3.yohototo.top&type=ws&path=%2Ftyxyws#🛡🌐 104.21.34.106:443🎤
 vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@154.12.52.214:443?security=tls&sni=jp3.yohototo.top&type=ws&path=%2Ftyxyws#🛡🇺🇸 154.12.52.214:443🚑
 vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@154.12.53.59:8443?security=tls&type=ws&path=tyxyws&sni=jp3.yohototo.top#🛡🇺🇸 154.12.53.59:8443🔦
 vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@45.66.129.12:443?security=tls&type=ws&path=/tyxyws&sni=jp3.yohototo.top#🛡🇯🇵 45.66.129.12:443🥕
